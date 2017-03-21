@@ -1,4 +1,5 @@
 Components breakdown
+
 Our platform will be based upon the MVC architecture, which provides a modular design that reduces coupling and effectively utilizes object-oriented technology. Our “Model” layer is essentially just our firebase database platform. This is where the data resides, it does not manage or manipulate itself. Our “Controller” layer will be the Services, which act as middlemen between the API’s, Database, and the Components. The Components make up the view layer. They are what the user sees. They receive data and commands from the Services in order to properly render themselves.
 Main view:
 
