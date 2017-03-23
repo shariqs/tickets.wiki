@@ -1,7 +1,7 @@
 
 Architecture Flow
 
-![](http://s377.photobucket.com/user/techmciver/media/image00%20copy%202_zpsnbeys3ot.png.html?filters[user]=146314628&filters[recent]=1&filters[publicOnly]=1&sort=1&o=0&action=Copy&postlogin=true&action=Copy)
+![]([URL=http://s377.photobucket.com/user/techmciver/media/Screen%20Shot%202017-03-21%20at%202.31.14%20PM_zpsq4uvxvo9.png.html][IMG]http://i377.photobucket.com/albums/oo215/techmciver/Screen%20Shot%202017-03-21%20at%202.31.14%20PM_zpsq4uvxvo9.png[/IMG][/URL])
 
 For the architecture flow of this website, we will have a simplified design so the consumers can be easily navigate and selling or buying the tickets. As we are using AngularJS as the framework to create ‘single page’ website, we will have these main views: Main view, Search & Browse view, Cart View and Transaction View. 
 
