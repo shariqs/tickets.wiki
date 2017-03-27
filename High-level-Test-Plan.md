@@ -9,40 +9,30 @@ First, we will focus on the User Interface (UI) of the web development process. 
 
 Many of our tests scenarios will assess the functionality of our design components in the following ways.
 
-1. Website functionality 
-
-2. Website consistency (real time updates)
-
-3. Database collections
-
-4. Event collections 
-
-5. Event searches
-
-6. Transactions 
-
-7. Exceptions 
-
-8. Error messages (invalid parameters, and responses) 
+* Website functionality 
+* Website consistency (real time updates)
+* Database collections
+* Event collections 
+* Event searches
+* Transactions 
+* Exceptions 
+* Error messages (invalid parameters, and responses) 
 
 ![](http://i377.photobucket.com/albums/oo215/techmciver/Screen%20Shot%202017-03-21%20at%202.33.11%20PM_zpsuocchajn.png)
 
 
 
 2. Test metrics including success criteria; tools and methodology to be use, … etc.
+
 Our testing metrics will focus on the executions of our use case scenarios as well as the following evaluations. 
 
 * Purchaser tries to buy a ticket but form of payment does not go through 
-
 * (Flooding) Many people are trying to buy or access the same tickets however, users are not able to confirm the purchase of the ticket
-
 * Purchaser buys a ticket, and wants to cancel (or tries to log out)
-
 * Purchaser tries to buys a ticket, the destination is more than hour away 
-
 * Purchaser buys a ticket but, the discount is not applied 
-
 * Purchaser buys a ticket pays a discount however seller discount was not applied 
+
 
 Our sets of testing metric will not only include our use cases but also, some test cases will be based on the components of our design even though the internal structure will not be revealed.
 
